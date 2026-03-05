@@ -167,15 +167,6 @@ src/
 
 ---
 
-## 🖥️ Screenshot
-
-| Halaman Input                                            | Halaman Hasil                               |
-| -------------------------------------------------------- | ------------------------------------------- |
-| Pilih gejala dengan checkbox, coverage preview real-time | Hero banner diagnosis utama + gauge animasi |
-| Grouped per kategori, search filter                      | Tabel diagnosis diferensial + CF chain      |
-
----
-
 ## 🛠️ Tech Stack
 
 | Teknologi          | Kegunaan                           |
@@ -191,24 +182,6 @@ src/
 
 ---
 
-## 📚 Referensi
-
-- Shortliffe, E.H. & Buchanan, B.G. (1975). _A model of inexact reasoning in medicine_. Mathematical Biosciences, 23(3-4), 351–379.
-- Giarratano, J. & Riley, G. (2005). _Expert Systems: Principles and Programming_. Thomson Course Technology.
-- Kusumadewi, S. (2003). _Artificial Intelligence: Teknik dan Aplikasinya_. Graha Ilmu.
-
----
-
 ## 👨‍💻 Developer
 
 Dibuat sebagai proyek **Sistem Pakar** dengan implementasi metode Certainty Factor untuk diagnosa penyakit kulit.
-
-- **Metode AI**: Knowledge-Based System, Certainty Factor
-- **Domain**: Dermatologi (Penyakit Kulit)
-- **Kelompok**: 4
-
----
-
-## 📄 Lisensi
-
-MIT License — bebas digunakan dan dimodifikasi dengan mencantumkan kredit.
